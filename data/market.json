@@ -1,35 +1,35 @@
 {
-  "lastAttemptAt": "2026-12-10T22:59:33+00:00",
+  "lastAttemptAt": "2026-12-11T23:40:54+00:00",
   "errors": [],
   "latest": {
-    "date": "2026-12-09",
-    "arabica": 278.75,
-    "robusta": 2780.0,
+    "date": "2026-12-10",
+    "arabica": 279.55,
+    "robusta": 2752.0,
     "contractA": "KCZ26",
     "contractR": "RCF27",
     "source": "Coffee Board of India — Futures Price",
     "sourceUrl": "https://coffeeboard.gov.in/"
   },
   "curve": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "arabica": [
       {
         "delivery": "2026-12",
         "label": "Dec-2026",
         "contract": "KCZ26",
-        "price": 278.75
+        "price": 279.55
       },
       {
         "delivery": "2027-03",
         "label": "Mar-2027",
         "contract": "KCH27",
-        "price": 275.0
+        "price": 275.55
       },
       {
         "delivery": "2027-05",
         "label": "May-2027",
         "contract": "KCK27",
-        "price": 268.7
+        "price": 267.3
       }
     ],
     "robusta": [
@@ -37,19 +37,19 @@
         "delivery": "2027-01",
         "label": "Jan-2027",
         "contract": "RCF27",
-        "price": 2780.0
+        "price": 2752.0
       },
       {
         "delivery": "2027-03",
         "label": "Mar-2027",
         "contract": "RCH27",
-        "price": 2785.0
+        "price": 2743.0
       },
       {
         "delivery": "2027-05",
         "label": "May-2027",
         "contract": "RCK27",
-        "price": 2761.0
+        "price": 2715.0
       }
     ]
   },
@@ -343,20 +343,29 @@
       "contractR": "RCF27",
       "source": "Coffee Board of India — Futures Price",
       "sourceUrl": "https://coffeeboard.gov.in/"
+    },
+    {
+      "date": "2026-12-10",
+      "arabica": 279.55,
+      "robusta": 2752.0,
+      "contractA": "KCZ26",
+      "contractR": "RCF27",
+      "source": "Coffee Board of India — Futures Price",
+      "sourceUrl": "https://coffeeboard.gov.in/"
     }
   ],
-  "lastSuccessAt": "2026-12-10T22:59:33+00:00",
+  "lastSuccessAt": "2026-12-11T23:40:54+00:00",
   "fx": {
     "usd": {
-      "rate": 4.0965,
-      "date": "2026-12-10",
-      "no": "240/A/NBP/2026",
+      "rate": 4.1325,
+      "date": "2026-12-11",
+      "no": "241/A/NBP/2026",
       "source": "NBP tabela A"
     },
     "eur": {
-      "rate": 4.4515,
-      "date": "2026-12-10",
-      "no": "240/A/NBP/2026",
+      "rate": 4.4788,
+      "date": "2026-12-11",
+      "no": "241/A/NBP/2026",
       "source": "NBP tabela A"
     }
   },
