@@ -1,6 +1,8 @@
 {
-  "lastAttemptAt": "2026-12-16T17:22:02+00:00",
-  "errors": [],
+  "lastAttemptAt": "2026-12-17T13:21:22+00:00",
+  "errors": [
+    "Coffee Board: Invalid delivery month"
+  ],
   "latest": {
     "date": "2026-12-15",
     "arabica": 280.7,
@@ -384,22 +386,21 @@
   "lastSuccessAt": "2026-12-16T17:22:02+00:00",
   "fx": {
     "usd": {
-      "rate": 4.167,
-      "date": "2026-12-16",
-      "no": "244/A/NBP/2026",
+      "rate": 4.1587,
+      "date": "2026-12-17",
+      "no": "245/A/NBP/2026",
       "source": "NBP tabela A"
     },
     "eur": {
-      "rate": 4.4677,
-      "date": "2026-12-16",
-      "no": "244/A/NBP/2026",
+      "rate": 4.4504,
+      "date": "2026-12-17",
+      "no": "245/A/NBP/2026",
       "source": "NBP tabela A"
     }
   },
   "schemaVersion": 1,
   "warnings": [
     "Financial Times: FT price outside session range. Próba źródła zapasowego.",
-    "Investing: HTTP Error 403: Forbidden. Próba źródła zapasowego.",
-    "Użyto źródła zapasowego: Coffee Board of India."
+    "Investing: HTTP Error 403: Forbidden. Próba źródła zapasowego."
   ]
 }
