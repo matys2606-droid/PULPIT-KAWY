@@ -1,37 +1,35 @@
 {
-  "lastAttemptAt": "2026-12-17T13:21:22+00:00",
-  "errors": [
-    "Coffee Board: Invalid delivery month"
-  ],
+  "lastAttemptAt": "2026-12-18T12:56:27+00:00",
+  "errors": [],
   "latest": {
-    "date": "2026-12-15",
-    "arabica": 280.7,
-    "robusta": 2634.0,
+    "date": "2026-12-16",
+    "arabica": 289.1,
+    "robusta": 2710.0,
     "contractA": "KCZ26",
     "contractR": "RCF27",
     "source": "Coffee Board of India — Futures Price",
     "sourceUrl": "https://coffeeboard.gov.in/"
   },
   "curve": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "arabica": [
       {
         "delivery": "2026-12",
         "label": "Dec-2026",
         "contract": "KCZ26",
-        "price": 280.7
+        "price": 289.1
       },
       {
         "delivery": "2027-03",
         "label": "Mar-2027",
         "contract": "KCH27",
-        "price": 272.7
+        "price": 279.1
       },
       {
         "delivery": "2027-05",
         "label": "May-2027",
         "contract": "KCK27",
-        "price": 263.9
+        "price": 270.2
       }
     ],
     "robusta": [
@@ -39,19 +37,19 @@
         "delivery": "2027-01",
         "label": "Jan-2027",
         "contract": "RCF27",
-        "price": 2634.0
+        "price": 2710.0
       },
       {
         "delivery": "2027-03",
         "label": "Mar-2027",
         "contract": "RCH27",
-        "price": 2654.0
+        "price": 2732.0
       },
       {
         "delivery": "2027-05",
         "label": "May-2027",
         "contract": "RCK27",
-        "price": 2638.0
+        "price": 2715.0
       }
     ]
   },
@@ -381,26 +379,36 @@
       "contractR": "RCF27",
       "source": "Coffee Board of India — Futures Price",
       "sourceUrl": "https://coffeeboard.gov.in/"
+    },
+    {
+      "date": "2026-12-16",
+      "arabica": 289.1,
+      "robusta": 2710.0,
+      "contractA": "KCZ26",
+      "contractR": "RCF27",
+      "source": "Coffee Board of India — Futures Price",
+      "sourceUrl": "https://coffeeboard.gov.in/"
     }
   ],
-  "lastSuccessAt": "2026-12-16T17:22:02+00:00",
+  "lastSuccessAt": "2026-12-18T12:56:27+00:00",
   "fx": {
     "usd": {
-      "rate": 4.1587,
-      "date": "2026-12-17",
-      "no": "245/A/NBP/2026",
+      "rate": 4.1458,
+      "date": "2026-12-18",
+      "no": "246/A/NBP/2026",
       "source": "NBP tabela A"
     },
     "eur": {
-      "rate": 4.4504,
-      "date": "2026-12-17",
-      "no": "245/A/NBP/2026",
+      "rate": 4.447,
+      "date": "2026-12-18",
+      "no": "246/A/NBP/2026",
       "source": "NBP tabela A"
     }
   },
   "schemaVersion": 1,
   "warnings": [
     "Financial Times: FT price outside session range. Próba źródła zapasowego.",
-    "Investing: HTTP Error 403: Forbidden. Próba źródła zapasowego."
+    "Investing: HTTP Error 403: Forbidden. Próba źródła zapasowego.",
+    "Użyto źródła zapasowego: Coffee Board of India."
   ]
 }
