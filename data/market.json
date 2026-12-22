@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-21T15:41:02+00:00",
+  "lastAttemptAt": "2026-12-22T14:15:41+00:00",
   "errors": [
     "Coffee Board: Invalid delivery month"
   ],
@@ -395,21 +395,21 @@
   "lastSuccessAt": "2026-12-20T12:32:22+00:00",
   "fx": {
     "usd": {
-      "rate": 4.142,
-      "date": "2026-12-21",
-      "no": "247/A/NBP/2026",
+      "rate": 4.1351,
+      "date": "2026-12-22",
+      "no": "248/A/NBP/2026",
       "source": "NBP tabela A"
     },
     "eur": {
-      "rate": 4.429,
-      "date": "2026-12-21",
-      "no": "247/A/NBP/2026",
+      "rate": 4.4316,
+      "date": "2026-12-22",
+      "no": "248/A/NBP/2026",
       "source": "NBP tabela A"
     }
   },
   "schemaVersion": 1,
   "warnings": [
-    "Financial Times: Missing or changed FT historical price table. Próba źródła zapasowego.",
-    "Investing: 'historicalData'. Próba źródła zapasowego."
+    "Financial Times: FT price outside session range. Próba źródła zapasowego.",
+    "Investing: HTTP Error 403: Forbidden. Próba źródła zapasowego."
   ]
 }
