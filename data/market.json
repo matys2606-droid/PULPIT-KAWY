@@ -1,7 +1,7 @@
 {
-  "lastAttemptAt": "2026-12-25T13:58:43+00:00",
+  "lastAttemptAt": "2026-12-26T13:21:39+00:00",
   "errors": [
-    "Coffee Board: Invalid delivery month"
+    "Coffee Board: HTTP Error 503: Service Unavailable"
   ],
   "latest": {
     "date": "2026-12-16",
