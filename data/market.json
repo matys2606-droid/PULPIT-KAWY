@@ -1,7 +1,7 @@
 {
-  "lastAttemptAt": "2026-12-27T13:31:42+00:00",
+  "lastAttemptAt": "2026-12-28T16:53:10+00:00",
   "errors": [
-    "Coffee Board: HTTP Error 503: Service Unavailable"
+    "Coffee Board: Invalid delivery month"
   ],
   "latest": {
     "date": "2026-12-16",
@@ -395,15 +395,15 @@
   "lastSuccessAt": "2026-12-20T12:32:22+00:00",
   "fx": {
     "usd": {
-      "rate": 4.1542,
-      "date": "2026-12-23",
-      "no": "249/A/NBP/2026",
+      "rate": 4.1433,
+      "date": "2026-12-28",
+      "no": "250/A/NBP/2026",
       "source": "NBP tabela A"
     },
     "eur": {
-      "rate": 4.4388,
-      "date": "2026-12-23",
-      "no": "249/A/NBP/2026",
+      "rate": 4.4261,
+      "date": "2026-12-28",
+      "no": "250/A/NBP/2026",
       "source": "NBP tabela A"
     }
   },
