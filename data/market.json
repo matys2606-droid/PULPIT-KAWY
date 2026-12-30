@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-29T15:10:29+00:00",
+  "lastAttemptAt": "2026-12-30T14:29:30+00:00",
   "errors": [
     "Coffee Board: Invalid delivery month"
   ],
@@ -395,15 +395,15 @@
   "lastSuccessAt": "2026-12-20T12:32:22+00:00",
   "fx": {
     "usd": {
-      "rate": 4.1538,
-      "date": "2026-12-29",
-      "no": "251/A/NBP/2026",
+      "rate": 4.1821,
+      "date": "2026-12-30",
+      "no": "252/A/NBP/2026",
       "source": "NBP tabela A"
     },
     "eur": {
-      "rate": 4.4313,
-      "date": "2026-12-29",
-      "no": "251/A/NBP/2026",
+      "rate": 4.4368,
+      "date": "2026-12-30",
+      "no": "252/A/NBP/2026",
       "source": "NBP tabela A"
     }
   },
